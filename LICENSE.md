@@ -1,4 +1,4 @@
-# 
+# Nuevo DaVinci Resolve para PC scripts es el mejor DaVinci Resolve para PC scripts con edición multitrack y cámara lenta. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
